@@ -1,6 +1,6 @@
 # AWS Monitoring & Alerting System (Terraform)
 
-![Terraform CI](https://github.com/YOUR_GITHUB_USERNAME/aws-monitoring-alerting-terraform/actions/workflows/terraform-ci.yml/badge.svg)
+![Terraform CI](https://github.com/mohanursk/aws-monitoring-alerting-terraform/actions/workflows/terraform-ci.yml/badge.svg)
 ![Terraform](https://img.shields.io/badge/IaC-Terraform-7B42BC?logo=terraform&logoColor=white)
 ![AWS](https://img.shields.io/badge/Cloud-AWS-FF9900?logo=amazonaws&logoColor=white)
 
@@ -70,7 +70,7 @@ All thresholds are Terraform variables. Alarms notify on both **ALARM** and **OK
 **Prerequisites:** Terraform >= 1.5, AWS CLI v2, an AWS account, and credentials configured with `aws configure`.
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/aws-monitoring-alerting-terraform.git
+git clone https://github.com/mohanursk/aws-monitoring-alerting-terraform.git
 cd aws-monitoring-alerting-terraform
 
 cp terraform.tfvars.example terraform.tfvars   # set alert_emails
@@ -149,7 +149,7 @@ Terraform (providers, variables, `for_each`, `count`, data sources, lifecycle pr
 
 ## Author
 
-**YOUR_NAME** - [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN) - [GitHub](https://github.com/YOUR_GITHUB_USERNAME)
+**YOUR_NAME** - [GitHub](https://github.com/mohanursk)
 
 ## License
 
